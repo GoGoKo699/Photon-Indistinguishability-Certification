@@ -82,3 +82,9 @@ These small instances check the formulas and expose particular failure modes. Se
 ## A decision with certified errors
 
 The [six-port example](../science/six-ports.md) has a second check independent of the floating-point eigensolver. Integer group algebra multiplication certifies the spectral gap. Outward rounding followed by rational binomial sums bounds both error probabilities for 350 batches. Only the printed decimals are rounded.
+
+## Sharp single-batch guarantees
+
+Run `python3 verification/random_blocks.py` with the standard library. The [random-block proof](../science/random-blocks.md) starts from the [six-port coefficients](https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/a0550fedbff876de21a6a6c37755a4c9d15f7091/science/sectors.md). The script takes those rows as data and checks every shape through eighteen slots by a separate method. It expands a block pass effect into sums over conjugacy classes, concatenates the cycle lists of disjoint permutations and evaluates characters by the Murnaghan–Nakayama rule. This avoids assuming independent block outcomes.
+
+At 90% transmission the six-port minima at six, twelve and eighteen inputs are 140697/250000, 124659/220000 and 373977/680000. Only the first is attained by (4,2). The script also checks the pair benchmark, the comparison operator, the polynomial identities and rational brackets for both crossings. The induction in the proof covers larger sizes.

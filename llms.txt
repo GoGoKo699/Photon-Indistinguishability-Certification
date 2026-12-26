@@ -9,6 +9,7 @@
 - [Science guide](science/README.md) — proof dependencies and interpretation.
 - [Promises](science/model.md) — parameter ranges, correlations and measurement model.
 - [Receiver](science/test.md) — exact counts, random pairing, optional bypass and confidence.
+- [Random six-port blocks](science/random-blocks.md) and [exact checks](verification/random_blocks.py) — sharp one-shot ratio against all correlated defects, compared with random pairs. No dark counts. The fixed three-layout theorem concerns batch scaling instead.
 - [Layouts](science/layouts.md) — three fixed matchings and the two-matching obstruction.
 - [Joint converse](science/converse.md) — two internal modes, blue survivors and adaptive blocks.
 - [Counting lemma](science/smoothing.md) — annihilation, second moment and Poisson entropy.

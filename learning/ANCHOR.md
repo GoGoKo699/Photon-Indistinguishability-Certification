@@ -37,4 +37,18 @@ Imagine a nearly perfect blue source with a small chance that each photon is red
 
 The [lower bound](../science/converse.md) grants a stronger observer the list of blue survivors. On the remaining inputs red occupations are independent before mixing. Their output counts can be correlated. The [count inequality](../science/smoothing.md) removes one photon from each possible output and bounds the resulting ratios. A Poisson entropy inequality converts that optical calculation into a limit on distinguishing two probability laws. These statistical steps and the wiring theorem are developed separately from the tutorial.
 
-Finish with [six ports](../science/six-ports.md). The gap of one third concerns an ideal minus sign in a defective component. The count contrast is smaller because of the detectors. The decision threshold concerns the total number of exact coincidences over all 350 launches. Keeping those three quantities distinct is the key to reading the example.
+For counters with background, finish with [six ports](../science/six-ports.md). The gap of one third concerns an ideal minus sign in a defective component. The count contrast is smaller because of the detectors. The decision threshold concerns the total number of exact coincidences over all 350 launches. Keeping those three quantities distinct is the key to reading the example.
+
+## What changes when a single record must be conclusive?
+
+Set the dark-count rate to zero and keep 90% transmission. Read [Tichy §3.7.1](https://arxiv.org/pdf/1312.4266v2#page=23) for the phase acquired by a cyclic shift of the inputs. In a six-port Fourier array, a complete record from a symmetric source must have port labels summing to zero modulo six. Even some records with that sum cancel. For example, the five observed labels 0, 0, 1, 2, 4 would require a missing 5. The completed record has zero amplitude. The [six-port calculation](https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/a0550fedbff876de21a6a6c37755a4c9d15f7091/science/sectors.md) uses all such exclusions and computes the response for each symmetry type.
+
+Now place two arrays side by side. Imagine each array receives six equal packets, blue on the left and red on the right. Neither array can flag, although the whole input has a symmetry deficit. Fix the source first and then shuffle all twelve inputs. This can move a color difference inside an array, where interference reveals it.
+
+For a fixed split, write $`A`$ and $`D`$ for the two flag effects on disjoint sets of slots. The probability of at least one flag is
+
+```math
+\langle A\rangle+\langle D\rangle-\langle AD\rangle.
+```
+
+The last term keeps the correlations. In the [random-block proof](../science/random-blocks.md), averaging the wiring lets us evaluate this expression one symmetry type at a time. Follow one orthogonal tag through twelve inputs. Its position has eleven independent contrasts, five within each array and one between the arrays. The latter is invisible to this split. The fraction $`10/11`$ explains why the standard sector gives a different response from a single six-port array. The remaining step is to show that no other nonsymmetric sector does worse at twelve, even though a different sector is weakest at six.
