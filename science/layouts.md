@@ -119,7 +119,7 @@ Let $`|j\rangle`$ have one internal excitation at port $`j`$ and the other photo
 
 If the union is disconnected, take the coefficients constant on components with zero overall sum. Both layouts then see zero coincidences with certainty.
 
-Otherwise, for $`n\ge 3`$ a connected union of two matchings is a path or cycle. Order the vertices along it, indexing from zero, and choose $`v_j=e^{2\pi i j/n}/\sqrt n`$. Every tested edge has the same difference magnitude, including the closing edge of a cycle. In either layout the union bound gives
+For two vertices any antisymmetric pair gives a rejection probability at most one, sufficient for the bound below. For three or more vertices a connected union of two matchings is a path or cycle. Order the vertices along it, indexing from zero, and choose $`v_j=e^{2\pi i j/n}/\sqrt n`$. Every tested edge has the same difference magnitude, including the closing edge of a cycle. In either layout the union bound gives
 
 ```math
 \Pr_v(K\ge 1)

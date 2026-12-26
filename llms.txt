@@ -1,0 +1,19 @@
+# Photon indistinguishability certification
+
+> A test of perfect permutation symmetry in independent photon batches with unresolved internal states. The benchmark allows joint passive spatial optics and vacuum inputs. Number-resolving counters have independent uniform loss and additive Poisson noise.
+
+## Reading routes
+
+- [Overview](README.md) — physical mechanism and batch law.
+- [Six photons](science/six-ports.md) — explicit wiring and finite decision threshold.
+- [Science guide](science/README.md) — proof dependencies and interpretation.
+- [Promises](science/model.md) — parameter ranges, correlations and measurement model.
+- [Receiver](science/test.md) — exact counts, random pairing, optional bypass and confidence.
+- [Layouts](science/layouts.md) — three fixed matchings and the two-matching obstruction.
+- [Joint converse](science/converse.md) — two internal modes, blue survivors and adaptive blocks.
+- [Counting lemma](science/smoothing.md) — annihilation, second moment and Poisson entropy.
+- [Tutorial bridge](learning/ANCHOR.md) and [milestones](learning/MILESTONES.md) — study route.
+- [Checks](verification/README.md) and [code](verification/verify.py) — finite verification.
+- [Comparisons](references/README.md) and [bibliography](references/sources.bib) — inherited ingredients.
+
+Use the binary promises when quoting the rate. The three layouts apply to calibrated operation. The control requires an additional setting. The two-layout obstruction is specific to pairings. The collective lower bound applies even with a single shared secondary mode.
