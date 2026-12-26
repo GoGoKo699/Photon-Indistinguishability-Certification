@@ -26,7 +26,7 @@ For pairs, flag a coincidence in any balanced splitter. For a Fourier block use 
 - **Four counts.** Flag a translate of 0124.
 - **Fewer counts.** Always pass.
 
-Flag the batch if any block flags. The [local support and spectrum calculation](https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/main/science/sectors.md) gives 394, 54 and 6 forbidden records at sizes six, five and four. Every other record of a physically possible size has positive symmetric probability. Indeed a detected word can come from any bright full word containing it, by independent losses. For a globally symmetric input every permutation in every block acts as the identity. The block count laws therefore multiply on this subspace, even for entangled symmetric inputs. All joint records that pass have positive symmetric probability at attainable sizes. No zero-false-alarm rule can flag more of those records.
+Flag the batch if any block flags. The [local support and spectrum calculation](https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/a0550fedbff876de21a6a6c37755a4c9d15f7091/science/sectors.md) gives 394, 54 and 6 forbidden records at sizes six, five and four. Every other record of a physically possible size has positive symmetric probability. Indeed a detected word can come from any bright full word containing it, by independent losses. For a globally symmetric input every permutation in every block acts as the identity. The block count laws therefore multiply on this subspace, even for entangled symmetric inputs. All joint records that pass have positive symmetric probability at attainable sizes. No zero-false-alarm rule can flag more of those records.
 
 ## Local input to the proof
 
@@ -112,7 +112,7 @@ s+\frac{(1-s)q(10n-42)-30s}{n(n-3)}
 \gt s\frac{n}{n-1}.
 ```
 
-For the last inequality, $`(1-s)q(10n-42)\gt s(n+28)`$ at twelve and the left slope is larger. Also $`n(n-3)/(n-1)\lt n-2`$. The standard eigenvalue is exactly $`sn/(n-1)`$, proving the induction for all multiples of six at least twelve.
+For the last inequality, $`(1-s)q(10n-42)\gt s(n+28)`$ at twelve and the left slope is larger. Also $`n(n-3)/(n-1)\lt n-2`$. The standard eigenvalue is exactly $`sn/(n-1)`$, proving the induction for all multiples of six with at least twelve inputs.
 
 ## Six-port blocks at every transmission
 
@@ -177,7 +177,7 @@ This closes the induction. All inequalities are on operators or their representa
 
 ## Where the advantage starts
 
-For multiples of six at least twelve, comparing the two standard eigenvalues reduces to $`5u\gt3\eta^2`$. The strict win starts above the unique root in the unit interval of
+For multiples of six with at least twelve inputs, comparing the two standard eigenvalues reduces to $`5u\gt3\eta^2`$. The strict win starts above the unique root in the unit interval of
 
 ```math
 5\eta^4-2\eta^3+12\eta^2-9=0,

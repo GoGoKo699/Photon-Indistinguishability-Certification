@@ -4,7 +4,20 @@
 
 The key is to count **exactly one photon at each output** of a balanced beam splitter. Perfectly matched photons leave together. Loss alone cannot put a photon in the empty port. An extra detector count alone cannot remove a photon from the occupied port. Together they can imitate a split.
 
-## A six-photon example
+## When one batch must give a conclusive answer
+
+At 90% transmission with **no dark counts**, randomly regroup the inputs into six-port Fourier interferometers. An impossible count pattern in any block certifies a defect. For example, seeing photons at 0, 1, 2 and 4 certifies one even when two photons are missing.
+
+The [six-port spectrum in Photon Mismatch Under Loss](https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/a0550fedbff876de21a6a6c37755a4c9d15f7091/science/sectors.md) gives the response to every symmetry type. The [random wiring proof](science/random-blocks.md) turns it into the following sharp guarantees for arbitrary correlations. Each entry is the **minimum flag probability divided by the nonsymmetric weight**. The source is fixed before the wiring is drawn.
+
+| Number of photons | Random pairs | Random six-ports |
+| --- | ---: | ---: |
+| Six | 0.486 | **0.562788** |
+| Twelve or more, divisible by six | $`0.405 n/(n-1)`$ | $`0.5194125 n/(n-1)`$ |
+
+The hardest six-photon defect cannot be represented by a single orthogonal photon among five matching ones. Once the shuffle spans two or more blocks, one such photon attains the worst case. The proof retains correlations across blocks.
+
+## A six-photon example with detector background
 
 Use three beam splitters per batch, 90% transmission and a mean of 0.01 independent Poisson dark counts per output. To distinguish perfect symmetry from a deficit of at least 10%, run **350 batches** and reject on **six or more** exact split records in total.
 
@@ -48,6 +61,7 @@ Run the [finite checks](verification/README.md) from the repository root with Py
 
 ```sh
 python3 verification/verify.py
+python3 verification/random_blocks.py
 ```
 
 ## Purpose and contact

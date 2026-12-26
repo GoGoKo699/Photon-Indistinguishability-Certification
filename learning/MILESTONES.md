@@ -42,13 +42,13 @@ Builds on M03, M05 · [Joint bound](../science/converse.md) · Tichy §3.2
 
 ### M07 · What is a swap sign?
 
-Interpret symmetry and antisymmetry as orthogonal outcomes on two internal slots.
+Interpret symmetry and antisymmetry as orthogonal outcomes on two internal slots. With zero background, explain why a split detects the antisymmetric outcome only if both photons survive.
 
 Builds on M02, M03 · [Pair test](../science/test.md) · Tichy §2.2
 
 ### M08 · How do swaps define the target?
 
-Use permutation averaging to project onto symmetric vectors. Distinguish support there from a permutation-invariant mixture.
+Use permutation averaging to project onto symmetric vectors. Distinguish support there from a permutation-invariant mixture. Project a single tag at a specified site onto its equal superposition over all sites and recover symmetric weight $`1/n`$.
 
 Builds on M07 · [Decision model](../science/model.md) · Tichy §3.2
 
@@ -92,15 +92,15 @@ Builds on M07, M10, M13 · [Pair test](../science/test.md) · Tichy §2.2
 
 ### M15 · What survives correlated inputs?
 
-Condition on the joint swap signs and identify precisely which randomness remains independent.
+Condition on the joint swap signs and identify precisely which randomness remains independent. For two disjoint arrays, compare the expectation of the product of flag effects with the product of their expectations.
 
-Builds on M09, M14 · [Pair test](../science/test.md)
+Builds on M09, M14 · [Pair test](../science/test.md) · [Two arrays](ANCHOR.md#what-changes-when-a-single-record-must-be-conclusive)
 
 ### M16 · Why can a random pairing work?
 
-Factor a permutation into two involutions and bound its action by the probability of any minus sign.
+Factor a permutation into two involutions and bound its action by the probability of any minus sign. In the zero-background setting, fix the input before drawing a uniform wiring. Explain how averaging the resulting flag operator makes it scalar on each permutation symmetry type.
 
-Builds on M08, M15 · [Pair test](../science/test.md)
+Builds on M08, M15 · [Pair test](../science/test.md) · [Random wiring](../science/random-blocks.md)
 
 ### M17 · What does the third layout add?
 
@@ -140,9 +140,9 @@ Builds on M11, M20, M21 · [Pair test](../science/test.md)
 
 ### M23 · How does this work at six ports?
 
-Connect a polynomial on permutations to a certified gap and compute the two binomial tails with outward rounding.
+Connect a polynomial on permutations to a certified gap and compute the two binomial tails with outward rounding. Then switch off the background and use one Fourier array. Check why the five labels 0, 0, 1, 2, 4 give a conclusive flag. Compare the minimum response per unit symmetry deficit, $`0.562788`$, with the random-pair value $`0.486`$ at 90% transmission.
 
-Builds on M18, M20, M22 · [Six ports](../science/six-ports.md)
+Builds on M16, M18, M20, M22 · [Six ports with background](../science/six-ports.md) · [Fourier blocks](../science/random-blocks.md) · Tichy §3.7.1
 
 ### M24 · Which source challenges every device?
 
@@ -184,4 +184,6 @@ Builds on M24, M25, M28 · [Joint bound](../science/converse.md)
 
 Combine the test and converse. Locate the crossover, explain both limiting cases and separate testing from general fidelity estimation.
 
-Builds on M19, M22, M23, M29 · [Decision model](../science/model.md)
+Return to a single launch without background. At twelve inputs, count ten within-array contrasts among eleven independent tag contrasts. Multiply $`0.623295`$ by $`10/11`$. Trace how the symmetrizer bound controls every other nonsymmetric sector. Explain why a comparison of two wiring schemes leaves the best possible passive receiver open.
+
+Builds on M19, M22, M23, M29 · [Decision model](../science/model.md) · [Correlated blocks](../science/random-blocks.md)

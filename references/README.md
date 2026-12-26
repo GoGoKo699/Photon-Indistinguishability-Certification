@@ -19,3 +19,7 @@ We keep the symmetric weight and study a narrower decision task. Under the [dete
 - [Wu](https://doi.org/10.1007/PL00008749) gives the modified logarithmic Sobolev inequality for Poisson point processes. See also [Aryan, López-Rivera and Shenfeld, Theorem 1.1](https://arxiv.org/pdf/2410.06117). We include the finite-coordinate argument in the [count inequality](../science/smoothing.md). The optical step bounds the second moment of the count ratio by compressing a photon annihilation operator to inputs with at most one photon per port.
 
 The [bibliography](sources.bib) records sources by role in the argument. These comparisons concern the cited models and versions. They do not establish an exhaustive priority claim.
+
+## From one tag to all symmetry types
+
+The [six-port spectrum](https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/a0550fedbff876de21a6a6c37755a4c9d15f7091/science/sectors.md) supplies the count rule and the local coefficients for the [random-block theorem](../science/random-blocks.md). The earlier single-tag rate fixes only the standard representation. The new comparison bounds every other sector after averaging the joint pass operator. The proof uses Young branching and Pieri’s rule for the symmetric group. See Bruce E. Sagan, *The Symmetric Group*, second edition, Chapters 2 and 4, for the representation theory. The character calculation in the checks evaluates the same operator through conjugacy classes.
