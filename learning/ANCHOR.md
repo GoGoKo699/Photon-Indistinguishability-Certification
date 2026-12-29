@@ -52,3 +52,9 @@ For a fixed split, write $`A`$ and $`D`$ for the two flag effects on disjoint se
 ```
 
 The last term keeps the correlations. In the [random-block proof](../science/random-blocks.md), averaging the wiring lets us evaluate this expression one symmetry type at a time. Follow one orthogonal tag through twelve inputs. Its position has eleven independent contrasts, five within each array and one between the arrays. The latter is invisible to this split. The fraction $`10/11`$ explains why the standard sector gives a different response from a single six-port array. The remaining step is to show that no other nonsymmetric sector does worse at twelve, even though a different sector is weakest at six.
+
+## Send one group around the detector
+
+Tichy Section 3.7.1 derives a suppression law for an ideal Fourier multiport. Loss means that a partial record may have several possible completions. The [full rule](../science/random-blocks.md#what-to-flag) only flags records with no bright completion.
+
+Now keep the left six untouched. Of the eleven contrasts above, the five inside the left group make that group nonsymmetric while the right group passes with certainty. The five inside the right group and the one between groups leave the left group symmetric. After the random split this gives $`5/11`$ on the standard sector. The [retained-state calculation](../science/holdout.md) explains why the standard response matters even for a state with two boxes below the first row.

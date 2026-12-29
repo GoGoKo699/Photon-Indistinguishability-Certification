@@ -186,4 +186,6 @@ Combine the test and converse. Locate the crossover, explain both limiting cases
 
 Return to a single launch without background. At twelve inputs, count ten within-array contrasts among eleven independent tag contrasts. Multiply $`0.623295`$ by $`10/11`$. Trace how the symmetrizer bound controls every other nonsymmetric sector. Explain why a comparison of two wiring schemes leaves the best possible passive receiver open.
 
+Now leave one array untouched. Count only the five contrasts inside it. Use the [hidden-split proof](../science/holdout.md) to compare the two-box sectors and explain why exposing one more tested block multiplies the bound.
+
 Builds on M19, M22, M23, M29 · [Decision model](../science/model.md) · [Correlated blocks](../science/random-blocks.md)
