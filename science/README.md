@@ -11,6 +11,7 @@ An imperfect source and an imperfect detector can leave the same two counts. A s
 | Could an interferometer spanning all batches avoid the penalty? | [Joint measurement lower bound](converse.md) |
 | What keeps bunching from defeating that bound? | [Optical count ratios and Poisson entropy](smoothing.md) |
 | Which wiring is better for a conclusive flag without background? | [Sharp comparison of pairs and six-ports](random-blocks.md) |
+| How much risk remains on ports we keep untouched? | [Sharp hidden-split bound and exceptions](holdout.md) |
 | Which ingredients come from earlier results? | [Sources and comparisons](../references/README.md) |
 
 For the short route, follow the example, pair test and lower bound. The layouts and count inequality supply the two main proof steps. The [finite checks](../verification/README.md) cover detector probabilities, small wiring graphs and optical counting statistics.

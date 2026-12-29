@@ -17,6 +17,12 @@ The [six-port spectrum in Photon Mismatch Under Loss](https://github.com/GoGoKo6
 
 The hardest six-photon defect cannot be represented by a single orthogonal photon among five matching ones. Once the shuffle spans two or more blocks, one such photon attains the worst case. The proof retains correlations across blocks.
 
+## Can the untested photons be used?
+
+Fix one candidate before a hidden random split. Keep $`m`$ of $`M`$ photons and test the rest in the same six-ports. For $`m\ge6`$ or at least two tested blocks, the [largest probability of passing with a nonsymmetric remainder](science/holdout.md) is exactly $`(m-1)/(M-1)`$. At six kept and six tested the worst case is $`5/11`$. The certificate concerns the joint event, even when the candidate is entangled.
+
+[Multiphoton Distillation Threshold](https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold) combines this guarantee with a preparation bound. At fixed independent private-tag error it takes order $`(m/\delta)^2`$ raw inputs for 90% delivery with joint risk at most $`0\lt\delta\le1/2`$.
+
 ## A six-photon example with detector background
 
 Use three beam splitters per batch, 90% transmission and a mean of 0.01 independent Poisson dark counts per output. To distinguish perfect symmetry from a deficit of at least 10%, run **350 batches** and reject on **six or more** exact split records in total.
@@ -62,6 +68,7 @@ Run the [finite checks](verification/README.md) from the repository root with Py
 ```sh
 python3 verification/verify.py
 python3 verification/random_blocks.py
+python3 verification/holdout.py
 ```
 
 ## Purpose and contact

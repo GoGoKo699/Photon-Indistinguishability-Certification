@@ -23,3 +23,9 @@ The [bibliography](sources.bib) records sources by role in the argument. These c
 ## From one tag to all symmetry types
 
 The [six-port spectrum](https://github.com/GoGoKo699/Photon-Mismatch-Under-Loss/blob/a0550fedbff876de21a6a6c37755a4c9d15f7091/science/sectors.md) supplies the count rule and the local coefficients for the [random-block theorem](../science/random-blocks.md). The earlier single-tag rate fixes only the standard representation. The new comparison bounds every other sector after averaging the joint pass operator. The proof uses Young branching and Pieri’s rule for the symmetric group. See Bruce E. Sagan, *The Symmetric Group*, second edition, Chapters 2 and 4, for the representation theory. The character calculation in the checks evaluates the same operator through conjugacy classes.
+
+## Testing only part of the batch
+
+[Zhu and Hayashi](https://arxiv.org/abs/1909.01943) analyze adversarial verification of a pure target with a randomly retained register. [Wu and colleagues, page 2](https://arxiv.org/pdf/2012.03784#page=2) use a joint pass-and-error effect on multiple retained registers for a specified tensor power. The [hidden-split question](../science/holdout.md) instead targets the entire symmetric subspace of the surviving photons. Its exact risk depends on the optical response in each permutation sector. The whole-batch estimator of Robbio and colleagues consumes the batch.
+
+The [adaptive private-tag protocol](https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold/blob/200add3cc802ffa1c3a05547e4008e457cb9ecfe/science/protocol.md) prepares occupied ports. Our one-batch certificate allows a correlated state there, regardless of preparation method. The companion [resource proof](https://github.com/GoGoKo699/Multiphoton-Distillation-Threshold/blob/main/science/sampling.md) uses the source model to charge the raw cost of offering such a batch.
